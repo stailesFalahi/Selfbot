@@ -1,0 +1,5 @@
+﻿telethon
+aiogram
+python-dotenv
+jdatetime
+pytz
